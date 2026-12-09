@@ -9,8 +9,8 @@ from pathlib import Path
 
 LINE = (
     "Our guest Wi-Fi is called 'FBI Surveillance Van' and the password is "
-    "just 'password' - the neighbors stopped stealing it out of respect "
-    "for the commitment to the bit."
+    "'password123' - the neighbors stopped stealing it, not from fear, "
+    "but from respect for the commitment to the bit."
 )
 
 
